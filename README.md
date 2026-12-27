@@ -107,4 +107,4 @@ belgelendirme dizeleriyle açıklanmıştır.
 
 ## Lisans
 
-MIT — bkz. `LICENSE`.
+MIT — bkz. `LICENSE`..
